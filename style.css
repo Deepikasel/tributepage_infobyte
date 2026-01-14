@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.container {
+    background: white;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Header */
+.header {
+    background: #111;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 36px;
+}
+
+.subtitle {
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+/* Image Section */
+.image-section {
+    text-align: center;
+    padding: 30px;
+    background: #f4f4f4;
+}
+
+.image-section img {
+    width: 250px;
+    border-radius: 50%;
+    border: 5px solid #c33764;
+}
+
+/* Content */
+.content {
+    padding: 40px;
+}
+
+.content h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #c33764;
+}
+
+.content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Quote */
+.quote {
+    background: #1d2671;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Footer */
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
